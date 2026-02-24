@@ -68,15 +68,18 @@ This is expected for local AI.
 
 ## 📱 Screenshots
 
-<img width="1620" height="2880" alt="Samsung Galaxy S21 Ultra Screenshot 9" src="https://github.com/user-attachments/assets/d9b19dec-5192-49fb-b535-4b00bd08d856" />
-<img width="1620" height="2880" alt="Samsung Galaxy S21 Ultra Screenshot 8" src="https://github.com/user-attachments/assets/8847796b-4516-45b6-b3a5-560a7e5a3b11" />
-<img width="1620" height="2880" alt="Samsung Galaxy S21 Ultra Screenshot 7" src="https://github.com/user-attachments/assets/29d7d555-a5dc-4068-ba8d-f1bb6fd844b4" />
-<img width="1620" height="2880" alt="Samsung Galaxy S21 Ultra Screenshot 6" src="https://github.com/user-attachments/assets/dbc79bee-8c69-46a5-942f-dbbc9a33255c" />
-<img width="1620" height="2880" alt="Samsung Galaxy S21 Ultra Screenshot 5" src="https://github.com/user-attachments/assets/0dca25ca-3981-4d26-bed4-f903776e51a5" />
-<img width="1620" height="2880" alt="Samsung Galaxy S21 Ultra Screenshot 4" src="https://github.com/user-attachments/assets/ec3cef6d-d2d1-46c7-9255-e51d189ccf8c" />
-<img width="1620" height="2880" alt="Samsung Galaxy S21 Ultra Screenshot 3" src="https://github.com/user-attachments/assets/6d03a71c-c45a-4a3d-b387-571b9d6cfa17" />
-<img width="1620" height="2880" alt="Samsung Galaxy S21 Ultra Screenshot 2" src="https://github.com/user-attachments/assets/3d922cfb-705d-4adf-9f45-53a16a975111" />
-<img width="1620" height="2880" alt="Samsung Galaxy S21 Ultra Screenshot 1" src="https://github.com/user-attachments/assets/80db3b7e-f511-4172-8695-f77fda998a89" />
+<p align="center">
+  <img width="220" src="https://github.com/user-attachments/assets/80db3b7e-f511-4172-8695-f77fda998a89" />
+  <img width="220" src="https://github.com/user-attachments/assets/3d922cfb-705d-4adf-9f45-53a16a975111" />
+  <img width="220" src="https://github.com/user-attachments/assets/6d03a71c-c45a-4a3d-b387-571b9d6cfa17" />
+  <img width="220" src="https://github.com/user-attachments/assets/ec3cef6d-d2d1-46c7-9255-e51d189ccf8c" />
+  <img width="220" src="https://github.com/user-attachments/assets/0dca25ca-3981-4d26-bed4-f903776e51a5" />
+  <img width="220" src="https://github.com/user-attachments/assets/dbc79bee-8c69-46a5-942f-dbbc9a33255c" />
+  <img width="220" src="https://github.com/user-attachments/assets/29d7d555-a5dc-4068-ba8d-f1bb6fd844b4" />
+  <img width="220" src="https://github.com/user-attachments/assets/8847796b-4516-45b6-b3a5-560a7e5a3b11" />
+  <img width="220" src="https://github.com/user-attachments/assets/d9b19dec-5192-49fb-b535-4b00bd08d856" />
+</p>
+
 
 ---
 
