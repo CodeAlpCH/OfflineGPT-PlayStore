@@ -119,7 +119,6 @@ Production source code is maintained privately.
 
 ## 🛟 Support
 
-- Feature requests: GitHub Issues
 - Contact: info@codealp.ch
 
 ---
