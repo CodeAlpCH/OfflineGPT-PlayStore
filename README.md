@@ -1,129 +1,194 @@
-# OfflineGPT — Private AI on your Android device
-<img width="500" height="500" alt="quasar_logo" src="https://github.com/user-attachments/assets/d7c23d26-c33b-499b-a5eb-9a098bfb5d97" />
+# OfflineGPT — Private AI for Android
 
-On-device AI assistant for Android.  
-Chat offline, keep your data local, and use practical AI tools without mandatory cloud.
+<img width="240" alt="OfflineGPT Logo" src="https://github.com/user-attachments/assets/d7c23d26-c33b-499b-a5eb-9a098bfb5d97" />
 
-👉 After one-time model download, core features run fully offline.
+**Local AI. Privacy first. Cloud optional.**
 
----
+OfflineGPT is a privacy-first AI assistant for Android, combining
+on-device language models, local image generation, external API
+access and optional subscription-based cloud AI models in a
+single application.
 
-## 🚀 Play Store
-https://play.google.com/store/apps/details?id=com.offlinegpt.app
+Core local AI features work fully offline after the initial
+model download. No cloud subscription is required for local AI.
 
----
+## Download & Website
 
-## ✨ Highlights
+- [Download on Google Play](https://play.google.com/store/apps/details?id=com.offlinegpt.app)
+- [Official Website](https://offlinegpt.tech/)
+- [OfflineGPT Standalone Edition](https://github.com/CodeAlpCH/OfflineGPT-Standalone)
 
-- Runs local language models directly on your phone
-- Privacy-first: no required cloud backend
-- Optional API mode (bring your own key)
-- Multiple models depending on device capability
-- Chat history, prompt templates, and AI tools
-- Voice input and offline-focused workflows
-- Local image generation support (build-dependent)
+## Features
 
----
+- Local large language models (LLMs)
+- Fully offline AI chat
+- On-device image generation
+- Bring Your Own Key (BYOK)
+- Integrated, optional cloud AI models via subscription
+- Multiple model options based on device capabilities
+- Chat history and prompt templates
+- Practical AI tools for text and code
+- Voice input
+- Privacy-focused workflows
 
-## 🧠 What OfflineGPT is
+## AI Modes
 
-OfflineGPT focuses on **local AI inference on Android**.
+OfflineGPT offers four complementary ways to use AI.
 
-Instead of sending your prompts to a server, models run on your device — giving you:
+| Mode | Description | Internet required |
+| --- | --- | --- |
+| Local AI | Language models running directly on your device | No* |
+| Local Image Generation | On-device AI image generation | No* |
+| BYOK | External AI providers using your own API key | Yes |
+| OfflineGPT Cloud | Integrated cloud AI models via optional subscription | Yes |
 
-- Full data control
-- Offline availability
-- Predictable costs
-- No vendor lock-in
+*After the initial model download. Local model compatibility
+and performance depend on device hardware and app build.
 
-API mode exists for flexibility, not dependency.
+## Privacy & Data Control
 
----
+Privacy is a fundamental design principle of OfflineGPT.
 
-## 🔒 Privacy
+- Local AI inference runs directly on your device.
+- Local AI prompts do not require transmission to a server.
+- Cloud services are optional, not mandatory.
+- External API access is user-configured.
+- Users choose how and where their AI requests are processed.
 
-Privacy is a core design goal:
+When using cloud models or external API providers, requests
+are processed by the selected remote service.
 
-- Local inference keeps data on device
-- No hidden cloud requirement for local mode
-- API mode is opt-in and user-configured
+For further information, see the Google Play Data Safety
+section and the official website.
 
-See:
-- `PRIVACY.md`
-- Google Play Data Safety section
+## Performance & Compatibility
 
----
+On-device AI performance depends on your Android device
+and the selected model.
 
-## ⚙️ Performance
+Relevant factors include:
 
-On-device AI speed depends on hardware:
+- Available RAM
+- Processor and hardware acceleration
+- Model size and quantization
+- Available storage
+- Device temperature and thermal limitations
 
-- CPU / RAM / thermal limits matter
-- Entry-level phones are slower
-- Larger models require more resources
+Larger models generally require more resources.
+Local image generation availability depends on hardware
+compatibility and app build.
 
-This is expected for local AI.
-
----
-
-## 📱 Screenshots
+## Screenshots
 
 <p align="center">
-  <img width="220" src="https://github.com/user-attachments/assets/80db3b7e-f511-4172-8695-f77fda998a89" />
-  <img width="220" src="https://github.com/user-attachments/assets/3d922cfb-705d-4adf-9f45-53a16a975111" />
-  <img width="220" src="https://github.com/user-attachments/assets/6d03a71c-c45a-4a3d-b387-571b9d6cfa17" />
-  <img width="220" src="https://github.com/user-attachments/assets/ec3cef6d-d2d1-46c7-9255-e51d189ccf8c" />
-  <img width="220" src="https://github.com/user-attachments/assets/0dca25ca-3981-4d26-bed4-f903776e51a5" />
-  <img width="220" src="https://github.com/user-attachments/assets/dbc79bee-8c69-46a5-942f-dbbc9a33255c" />
-  <img width="220" src="https://github.com/user-attachments/assets/29d7d555-a5dc-4068-ba8d-f1bb6fd844b4" />
-  <img width="220" src="https://github.com/user-attachments/assets/8847796b-4516-45b6-b3a5-560a7e5a3b11" />
-  <img width="220" src="https://github.com/user-attachments/assets/d9b19dec-5192-49fb-b535-4b00bd08d856" />
+  <img width="220" alt="OfflineGPT Android screenshot 1" src="https://github.com/user-attachments/assets/80db3b7e-f511-4172-8695-f77fda998a89" />
+  <img width="220" alt="OfflineGPT Android screenshot 2" src="https://github.com/user-attachments/assets/3d922cfb-705d-4adf-9f45-53a16a975111" />
+  <img width="220" alt="OfflineGPT Android screenshot 3" src="https://github.com/user-attachments/assets/6d03a71c-c45a-4a3d-b387-571b9d6cfa17" />
+  <img width="220" alt="OfflineGPT Android screenshot 4" src="https://github.com/user-attachments/assets/ec3cef6d-d2d1-46c7-9255-e51d189ccf8c" />
+  <img width="220" alt="OfflineGPT Android screenshot 5" src="https://github.com/user-attachments/assets/0dca25ca-3981-4d26-bed4-f903776e51a5" />
+  <img width="220" alt="OfflineGPT Android screenshot 6" src="https://github.com/user-attachments/assets/dbc79bee-8c69-46a5-942f-dbbc9a33255c" />
+  <img width="220" alt="OfflineGPT Android screenshot 7" src="https://github.com/user-attachments/assets/29d7d555-a5dc-4068-ba8d-f1bb6fd844b4" />
+  <img width="220" alt="OfflineGPT Android screenshot 8" src="https://github.com/user-attachments/assets/8847796b-4516-45b6-b3a5-560a7e5a3b11" />
+  <img width="220" alt="OfflineGPT Android screenshot 9" src="https://github.com/user-attachments/assets/d9b19dec-5192-49fb-b535-4b00bd08d856" />
 </p>
 
+## Available Editions
 
----
+OfflineGPT is available in two editions.
 
-## 🗺 Roadmap
+### OfflineGPT — Google Play Edition
 
-- Better presets for low-end devices
-- Faster model loading
+The Google Play edition combines local AI capabilities
+with optional integrated cloud services and BYOK support.
+
+- Local language models
+- Local image generation
+- Bring Your Own Key (BYOK)
+- Optional subscription-based cloud AI models
+- Distribution through Google Play
+
+[Available on Google Play](https://play.google.com/store/apps/details?id=com.offlinegpt.app)
+
+### OfflineGPT — Standalone Edition
+
+An independent, free-to-use Android AI application
+distributed outside Google Play.
+
+- Local AI models
+- No integrated cloud services
+- No BYOK mode
+- Custom OpenAI-compatible API endpoints
+- Full control over model storage
+- Direct APK distribution through GitHub
+
+[Standalone Repository](https://github.com/CodeAlpCH/OfflineGPT-Standalone)
+
+## Frequently Asked Questions
+
+**Can I use OfflineGPT without an internet connection?**
+
+Yes. Supported local AI features work offline after the
+required models have been downloaded.
+
+**Do I need a subscription?**
+
+No subscription is required for local AI. Integrated
+cloud AI models are available through optional subscriptions.
+
+**Can I use my own API key?**
+
+Yes. The Google Play edition supports Bring Your Own Key
+(BYOK) for external AI providers.
+
+**Are there usage limits?**
+
+Local AI has no app-imposed generation limits.
+External API and integrated cloud usage may be subject
+to provider or subscription limits.
+
+**Why are some models slower than others?**
+
+Local inference performance depends on device hardware,
+available memory, model size and thermal conditions.
+
+**Is OfflineGPT open source?**
+
+No. OfflineGPT is proprietary software.
+This public repository provides product information,
+documentation and official links.
+
+## Development & Roadmap
+
+Ongoing development focuses on:
+
+- Local inference performance
 - Expanded model compatibility
-- UX polish and tool improvements
+- Improved hardware support
+- Faster model loading
+- Better usability and AI tools
 
----
+## Repository Purpose
 
-## ❓ FAQ
+This repository is the official public product repository
+for the Google Play edition of OfflineGPT.
 
-**Is it fully offline?**  
-Core text generation works offline after model download.
+It provides product documentation, screenshots,
+distribution links and general application information.
 
-**Why is generation slow on some phones?**  
-Local inference depends on hardware capability.
+The production source code is maintained privately.
 
-**Are there usage limits?**  
-Local mode has no app-imposed limits.  
-API mode depends on provider quotas.
+## Support & Contact
 
----
+Developed by **CodeAlpCH**.
 
-## 📦 Repository purpose
+- Website: [offlinegpt.tech](https://offlinegpt.tech/)
+- Email: [info@codealp.ch](mailto:info@codealp.ch)
+- GitHub: [CodeAlpCH](https://github.com/CodeAlpCH)
 
-This repository is a **public showcase**:
-- documentation
-- media
-- release links
+## License
 
-Production source code is maintained privately.
+OfflineGPT is proprietary software.
 
----
-
-## 🛟 Support
-
-- Contact: info@codealp.ch
-
----
-
-## 📄 License
-
-All rights reserved.  
-No permission is granted to copy, modify, or redistribute without explicit written consent.
+All rights reserved. No permission is granted to copy,
+modify or redistribute the software without explicit
+written consent.
