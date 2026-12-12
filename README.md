@@ -81,15 +81,14 @@ compatibility and app build.
 ## Screenshots
 
 <p align="center">
-  <img width="220" alt="OfflineGPT Android screenshot 1" src="https://github.com/user-attachments/assets/80db3b7e-f511-4172-8695-f77fda998a89" />
-  <img width="220" alt="OfflineGPT Android screenshot 2" src="https://github.com/user-attachments/assets/3d922cfb-705d-4adf-9f45-53a16a975111" />
-  <img width="220" alt="OfflineGPT Android screenshot 3" src="https://github.com/user-attachments/assets/6d03a71c-c45a-4a3d-b387-571b9d6cfa17" />
-  <img width="220" alt="OfflineGPT Android screenshot 4" src="https://github.com/user-attachments/assets/ec3cef6d-d2d1-46c7-9255-e51d189ccf8c" />
-  <img width="220" alt="OfflineGPT Android screenshot 5" src="https://github.com/user-attachments/assets/0dca25ca-3981-4d26-bed4-f903776e51a5" />
-  <img width="220" alt="OfflineGPT Android screenshot 6" src="https://github.com/user-attachments/assets/dbc79bee-8c69-46a5-942f-dbbc9a33255c" />
-  <img width="220" alt="OfflineGPT Android screenshot 7" src="https://github.com/user-attachments/assets/29d7d555-a5dc-4068-ba8d-f1bb6fd844b4" />
-  <img width="220" alt="OfflineGPT Android screenshot 8" src="https://github.com/user-attachments/assets/8847796b-4516-45b6-b3a5-560a7e5a3b11" />
-  <img width="220" alt="OfflineGPT Android screenshot 9" src="https://github.com/user-attachments/assets/d9b19dec-5192-49fb-b535-4b00bd08d856" />
+  <img width="220" alt="01 - Your AI, Your Setup" src="https://github.com/user-attachments/assets/2a8c7d66-693b-4448-b314-3ad218d83fd5" />
+  <img width="220" alt="02 - Stay Organized" src="https://github.com/user-attachments/assets/73d6df52-43d6-492f-af32-d53864e38056" />
+  <img width="220" alt="03 - Run AI on Device" src="https://github.com/user-attachments/assets/e4a3407c-8c8a-4d86-8ba4-d28019f44137" />
+  <img width="220" alt="04 - Generate Images Locally" src="https://github.com/user-attachments/assets/a0702f41-6a3d-48ef-a017-7494d3fd6ccb" />
+  <img width="220" alt="05 - Bring Your Own Providers" src="https://github.com/user-attachments/assets/af407f84-e778-48e0-a9f3-a63ba1513923" />
+  <img width="220" alt="06 - Use Powerful Hosted Models" src="https://github.com/user-attachments/assets/f774a2cb-52c3-4e15-b67c-96bd171c93dc" />
+  <img width="220" alt="07 - Tune AI Your Way" src="https://github.com/user-attachments/assets/e81fe8bd-b59c-43d1-83a8-298f18dc7047" />
+  <img width="220" alt="08 - Make It Yours" src="https://github.com/user-attachments/assets/5b93d449-beec-434b-95ff-90ad15175149" />
 </p>
 
 ## Available Editions
